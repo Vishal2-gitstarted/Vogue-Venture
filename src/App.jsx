@@ -48,7 +48,7 @@ function App() {
           }
         />
         <Route path="/layout" element={
-          <CheckAuth isAuthenticated={isAuthenticated} user={user} isLoading ={isLoading} >
+          <CheckAuth isAuthenticated={isAuthenticated} user={user} isLoading={isLoading} >
             <Layout />
           </CheckAuth>
         }>

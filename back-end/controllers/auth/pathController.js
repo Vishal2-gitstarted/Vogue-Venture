@@ -85,7 +85,7 @@ const logout = (req, res) => {
         success: true,
         message: 'Logout successfully',
     });
-}
+};
 
 
 

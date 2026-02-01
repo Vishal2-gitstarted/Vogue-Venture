@@ -5,7 +5,7 @@ function Layout() {
         <div className="layout-container">
             <div className="sidebar">
                 <div className="sidebar-content">
-                    <h1>Welcome to Fashtionnava</h1>
+                    <h1>Welcome to Fashionnava</h1>
                 </div>
             </div>
             <div className="main-content">
